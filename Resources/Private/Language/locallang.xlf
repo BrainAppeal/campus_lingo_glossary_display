@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-04-07T10:00:00+01:00" product-name="campus_lingo_glossary_display">
+        <header/>
+        <body>
+            <trans-unit id="entries">
+                <source>entries</source>
+            </trans-unit>
+            <trans-unit id="source_text">
+                <source>Source text</source>
+            </trans-unit>
+            <trans-unit id="translation">
+                <source>Translation</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

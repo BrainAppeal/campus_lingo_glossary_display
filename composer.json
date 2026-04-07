@@ -1,0 +1,38 @@
+{
+  "name": "brainappeal/campus_lingo_glossary_display",
+  "description": "Campus Lingo: Content element for showing glossary entries",
+  "type": "typo3-cms-extension",
+  "keywords": ["TYPO3 CMS", "TYPO3", "Extension", "Campus Lingo", "Campus", "Lingo", "Language", "Translation"],
+
+  "homepage": "https://www.brain-appeal.com/",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Brain Appeal DEV-Team",
+      "role": "Developer",
+      "email": "testing@brain-appeal.com"
+    },
+    {
+      "name": "Brain Appeal GmbH",
+      "role": "Company",
+      "email": "info@brain-appeal.com",
+      "homepage": "https://www.brain-appeal.com/"
+    }
+  ],
+  "require": {
+    "typo3/cms-core": "^12.4 || ^13.4",
+    "brainappeal/campus_lingo": "^3.0 || ^4.0",
+    "php": ">=8.1 <8.6"
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "campus_lingo_glossary_display"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "BrainAppeal\\CampusLingoGlossaryDisplay\\": "Classes/"
+    }
+  }
+}
+

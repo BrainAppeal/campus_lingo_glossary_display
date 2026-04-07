@@ -1,0 +1,9 @@
+tt_content {
+    cl_glossary =< lib.contentElement
+    cl_glossary {
+        templateName = CampusLingoGlossary
+        templateRootPaths {
+            20 = EXT:campus_lingo_glossary_display/Resources/Private/Templates/Content/
+        }
+    }
+}

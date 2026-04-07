@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" date="2026-04-07T10:00:00+01:00" product-name="campus_lingo_glossary_display">
+		<header/>
+		<body>
+			<trans-unit id="wizard.cl_glossary.title">
+				<source>Campus Lingo glossary</source>
+			</trans-unit>
+			<trans-unit id="wizard.cl_glossary.description">
+				<source>Output of the Campus Lingo glossary entries as a table</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

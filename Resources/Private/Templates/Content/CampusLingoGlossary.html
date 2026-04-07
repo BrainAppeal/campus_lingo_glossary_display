@@ -1,0 +1,24 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:clgd="http://typo3.org/ns/BrainAppeal/CampusLingoGlossaryDisplay/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+<f:layout name="Default"/>
+<f:section name="Main">
+    <f:variable name="glossaries" value="{clgd:getCampusLingoGlossary()}"/>
+    <f:for each="{glossaries}" as="glossary">
+        <h3>Campus Lingo Glossar {glossary.sourceLanguage} => {glossary.targetLanguage} ({glossary.entries -> f:count()} {f:translate(key: 'entries', extensionName: 'campus_lingo_glossary_display')})</h3>
+        <table class="table table-condensed table-striped glossary-table">
+            <tr>
+                <th>{f:translate(key: 'source_text', extensionName: 'campus_lingo_glossary_display')}</th>
+                <th>{f:translate(key: 'translation', extensionName: 'campus_lingo_glossary_display')}</th>
+            </tr>
+            <f:for each="{glossary.entries}" as="entry">
+                <tr>
+                    <td>{entry.sourceValue}</td>
+                    <td>{entry.targetValue}</td>
+                </tr>
+            </f:for>
+        </table>
+    </f:for>
+</f:section>
+</html>
